@@ -21,7 +21,6 @@ crates/orpheus-tauri/src-tauri/binaries/
 .idea/
 *.swp
 *.swo
-.entire/
 
 # OS
 .DS_Store
